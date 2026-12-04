@@ -8,17 +8,17 @@
   "action_items": [
     {
       "assignee": "Arjun",
-      "task": "Get the event posters printed by tomorrow.",
+      "task": "Print the posters",
       "deadline": "Tomorrow"
     },
     {
       "assignee": "Simran",
-      "task": "Call the venue to confirm the booking by Friday.",
+      "task": "Call and confirm the venue",
       "deadline": "Friday"
     },
     {
       "assignee": "Pooja",
-      "task": "Write the report by next Monday.",
+      "task": "Write the report",
       "deadline": "Next Monday"
     }
   ]

@@ -18,6 +18,6 @@
     }
   ],
   "open_questions": [
-    "What should the stage size be?"
+    "What about the stage size?"
   ]
 }

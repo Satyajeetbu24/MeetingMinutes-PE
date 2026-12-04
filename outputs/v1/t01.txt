@@ -9,17 +9,17 @@
     {
       "assignee": "Rohan",
       "task": "Book Seminar Hall 2",
-      "deadline": "2026-11-04 (Wednesday)"
+      "due_date": "by Wednesday"
     },
     {
       "assignee": "Meera",
-      "task": "Share a draft of the workshop poster",
-      "deadline": "2026-11-06 (Friday)"
+      "task": "Share a draft of the poster",
+      "due_date": "by Friday"
     },
     {
       "assignee": "Aisha",
       "task": "Email the sponsor list to the faculty advisor",
-      "deadline": "2026-11-10"
+      "due_date": "by 10 November"
     }
   ]
 }

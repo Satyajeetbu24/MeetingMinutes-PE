@@ -9,7 +9,7 @@
       "deadline": "2026-11-04"
     },
     {
-      "task": "Share a poster draft",
+      "task": "Share a draft of the poster",
       "owner": "Meera",
       "deadline": "2026-11-06"
     },

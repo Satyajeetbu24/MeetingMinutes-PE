@@ -1,6 +1,6 @@
 {
   "decisions": [
-    "The ticket price will be Rs 200."
+    "Ticket price is set at Rs 200."
   ],
   "action_items": [
     {

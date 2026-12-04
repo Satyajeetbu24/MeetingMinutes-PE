@@ -2,30 +2,33 @@
 {
   "decisions": [
     {
-      "decision": "Imran will take over preparing the budget sheet from Tara due to Tara's exams."
+      "decision": "Imran will take over the budget sheet task from Tara due to Tara's exam week.",
+      "made_by": "Lena"
     },
     {
-      "decision": "Tara will handle the social media calendar instead of the budget sheet."
+      "decision": "Tara will handle the social media calendar instead of the budget sheet.",
+      "made_by": "Tara"
     },
     {
-      "decision": "Lena's deadline for sending the final report is moved to November 20th to allow time to get the numbers first."
+      "decision": "The final report deadline is moved to the 20th to wait for the numbers.",
+      "made_by": "Lena"
     }
   ],
   "action_items": [
     {
-      "assignee": "Imran",
       "task": "Prepare the budget sheet",
-      "due_date": "2026-11-17"
+      "assigned_to": "Imran",
+      "deadline": "2026-11-17"
     },
     {
-      "assignee": "Tara",
       "task": "Handle the social media calendar",
-      "due_date": "2026-11-19"
+      "assigned_to": "Tara",
+      "deadline": "2026-11-19"
     },
     {
-      "assignee": "Lena",
       "task": "Send the final report",
-      "due_date": "2026-11-20"
+      "assigned_to": "Lena",
+      "deadline": "2026-11-20"
     }
   ]
 }

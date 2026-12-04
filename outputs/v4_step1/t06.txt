@@ -1,1 +1,19 @@
-{"decisions": [], "action_items": [{"task": "Submit the complaint letter to the warden", "owner": "Farhan", "deadline": "2026-11-18"}, {"task": "Get quotes from two caterers", "owner": "Isha", "deadline": "2026-11-16"}], "open_questions": ["Who will upgrade the routers on the third floor?", "Who will review the laundry timings?"]}
+{
+  "decisions": [],
+  "action_items": [
+    {
+      "task": "Submit the complaint letter to the warden",
+      "owner": "Farhan",
+      "deadline": "2026-11-18"
+    },
+    {
+      "task": "Get quotes from two caterers",
+      "owner": "Isha",
+      "deadline": "2026-11-16"
+    }
+  ],
+  "open_questions": [
+    "Who will look at upgrading the routers?",
+    "When will the laundry timings be reviewed?"
+  ]
+}

@@ -2,7 +2,7 @@
   "decisions": [
     "Imran will take over the budget sheet.",
     "Tara will handle the social media calendar.",
-    "Lena will send the final report by November 20th."
+    "Lena will send the final report on November 20th."
   ],
   "action_items": [
     {

@@ -14,7 +14,7 @@
     {
       "task": "Finish the slides",
       "owner": "Jon",
-      "deadline": "2026-11-19"
+      "deadline": "2026-11-20"
     },
     {
       "task": "Test the demo",

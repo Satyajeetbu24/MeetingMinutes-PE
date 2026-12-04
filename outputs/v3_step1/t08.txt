@@ -1,5 +1,7 @@
 {
-  "decisions": [],
+  "decisions": [
+    "The demo prep tasks are divided among Jon, Maya, and Zoe"
+  ],
   "action_items": [
     {
       "task": "Book the lab for the demo",

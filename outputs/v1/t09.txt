@@ -2,7 +2,7 @@
 {
   "decisions": [
     {
-      "decision": "Ticket price set to Rs 200"
+      "decision": "Ticket price is set to Rs 200."
     }
   ],
   "action_items": [

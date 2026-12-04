@@ -4,7 +4,7 @@
   ],
   "action_items": [
     {
-      "task": "Fix the login page mobile error",
+      "task": "Fix the login page mobile error bug",
       "owner": "Karan",
       "deadline": "2026-11-06"
     },

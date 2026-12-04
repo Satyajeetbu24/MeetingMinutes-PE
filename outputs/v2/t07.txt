@@ -1,6 +1,6 @@
 {
   "decisions": [
-    "The event will take place on Saturday."
+    "The event will be held on Saturday."
   ],
   "action_items": [
     {

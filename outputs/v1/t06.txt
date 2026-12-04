@@ -2,21 +2,21 @@
 {
   "decisions": [
     {
-      "topic": "Laundry timings",
-      "decision": "Agreed to review laundry timings at some point with no immediate rush."
+      "topic": "Wi-Fi Upgrades",
+      "status": "Deferred / Considered for the future"
     },
     {
-      "topic": "Gym",
-      "decision": "Deferred the discussion about adding a small gym to next year."
+      "topic": "Gym Facility",
+      "status": "Deferred to next year"
     },
     {
-      "topic": "Wi-Fi",
-      "decision": "Acknowledged the poor Wi-Fi on the third floor for potential router upgrades in the future."
+      "topic": "Laundry Timings",
+      "status": "Agreed to review eventually (no rush)"
     }
   ],
   "action_items": [
     {
-      "task": "Submit the mess complaint letter to the warden",
+      "task": "Submit the mess food complaint letter to the warden",
       "assignee": "Farhan",
       "deadline": "2026-11-18"
     },

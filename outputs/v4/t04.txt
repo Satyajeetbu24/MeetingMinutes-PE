@@ -1,6 +1,6 @@
 {
   "decisions": [
-    "The next department meeting will be held on 26 November"
+    "The next department meeting will be held on 26 November."
   ],
   "action_items": [
     {

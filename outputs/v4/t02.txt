@@ -1,6 +1,6 @@
 {
   "decisions": [
-    "We are using PostgreSQL instead of MongoDB"
+    "We are using PostgreSQL instead of MongoDB for the database"
   ],
   "action_items": [
     {

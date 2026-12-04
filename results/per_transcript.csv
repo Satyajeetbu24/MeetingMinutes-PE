@@ -1,9 +1,9 @@
 version,transcript,json_valid,key_items,matched,owner_ok,deadline_ok,strict_ok,extras,key_decisions,decisions_ok
-v1,t01,True,3,3,0,1,0,0,1,1
+v1,t01,True,3,3,0,0,0,0,1,1
 v1,t02,True,3,3,0,0,0,0,1,1
 v1,t03,True,3,3,1,0,0,0,0,0
 v1,t04,True,3,3,0,2,0,0,1,1
-v1,t05,True,3,3,0,0,0,0,0,0
+v1,t05,True,3,3,0,3,0,0,0,0
 v1,t06,True,2,2,0,1,0,0,0,0
 v1,t07,True,3,3,0,0,0,0,1,1
 v1,t08,True,5,5,0,0,0,0,0,0
@@ -16,7 +16,7 @@ v2,t04,True,3,3,3,3,3,0,1,1
 v2,t05,True,3,3,3,3,3,0,0,0
 v2,t06,True,2,2,2,2,2,0,0,0
 v2,t07,True,3,3,3,3,3,0,1,1
-v2,t08,True,5,5,5,5,5,0,0,0
+v2,t08,True,5,5,5,4,4,0,0,0
 v2,t09,True,6,6,6,6,6,0,1,1
 v2,t10,True,0,0,0,0,0,0,1,1
 v3,t01,True,3,3,3,3,3,0,1,1
