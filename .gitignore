@@ -1,2 +1,18 @@
-.DS_Store
+.venv/
 __pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+meeting_history.db
+*.sqlite
+*.sqlite3
+backups/
+*.backup
+*.bak
+.DS_Store
+
+# Local backup files
+app.py.backup*
+app.py.before-*
+app.py.sidebar*
