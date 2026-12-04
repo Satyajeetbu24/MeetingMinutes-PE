@@ -3,7 +3,7 @@
 **Course:** Prompt Engineering, B.Tech 5th Semester, Bennett University
 **Problem Pool ID:** C12 (Meeting notes to action items)
 **Author:** Satyajeet, Registration No. S24CSEU2429 (individual project)
-**Links:** GitHub [FILL] | YouTube [FILL] | LinkedIn [FILL]
+**Links:** GitHub https://github.com/Satyajeetbu24/MeetingMinutes-PE | YouTube [FILL] | LinkedIn [FILL]
 
 ## Declaration
 I declare that this project is my own work. External tools, models and sources are acknowledged in the References. AI tools were used to help build the project (test data, scripts and report drafts); I reviewed all content, ran all experiments myself, and the reported results come from my own runs. [FILL: add the faculty-prescribed declaration/certificate text if the LMS requires one]
