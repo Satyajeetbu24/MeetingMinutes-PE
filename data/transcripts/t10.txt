@@ -1,0 +1,9 @@
+MEETING: Hackathon Status Check (no action items)
+DATE: 2026-11-23 (Monday)
+---
+Rahul: Quick update. I already submitted the sponsorship form last week.
+Tina: Nice. Registrations are at 120 now.
+Rahul: The venue is confirmed too. All done there.
+Tina: Only issue is exams clashing. We have decided to postpone the hackathon to January.
+Rahul: Agreed. Nothing else pending then.
+Tina: Cool, that's it. Thanks.

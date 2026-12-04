@@ -1,0 +1,412 @@
+{
+  "t01": {
+    "meeting_date": "2026-11-02",
+    "decisions": [
+      {
+        "match": [
+          [
+            "workshop"
+          ]
+        ],
+        "note": "workshop on 20 Nov"
+      }
+    ],
+    "action_items": [
+      {
+        "match": [
+          [
+            "hall"
+          ]
+        ],
+        "owner": "rohan",
+        "deadline": "2026-11-04"
+      },
+      {
+        "match": [
+          [
+            "poster"
+          ]
+        ],
+        "owner": "meera",
+        "deadline": "2026-11-06"
+      },
+      {
+        "match": [
+          [
+            "sponsor"
+          ]
+        ],
+        "owner": "aisha",
+        "deadline": "2026-11-10"
+      }
+    ]
+  },
+  "t02": {
+    "meeting_date": "2026-11-04",
+    "decisions": [
+      {
+        "match": [
+          [
+            "postgres"
+          ]
+        ],
+        "note": "use PostgreSQL"
+      }
+    ],
+    "action_items": [
+      {
+        "match": [
+          [
+            "login"
+          ],
+          [
+            "bug"
+          ]
+        ],
+        "owner": "karan",
+        "deadline": "2026-11-06"
+      },
+      {
+        "match": [
+          [
+            "doc"
+          ]
+        ],
+        "owner": "priya",
+        "deadline": "2026-11-11"
+      },
+      {
+        "match": [
+          [
+            "deploy"
+          ],
+          [
+            "staging"
+          ]
+        ],
+        "owner": "sam",
+        "deadline": "2026-11-06"
+      }
+    ]
+  },
+  "t03": {
+    "meeting_date": "2026-11-10",
+    "decisions": [],
+    "action_items": [
+      {
+        "match": [
+          [
+            "guest"
+          ]
+        ],
+        "owner": "neha",
+        "deadline": "2026-11-12"
+      },
+      {
+        "match": [
+          [
+            "fee"
+          ]
+        ],
+        "owner": "dev",
+        "deadline": "2026-11-15"
+      },
+      {
+        "match": [
+          [
+            "sound"
+          ]
+        ],
+        "owner": null,
+        "deadline": "2026-11-20"
+      }
+    ]
+  },
+  "t04": {
+    "meeting_date": "2026-11-12",
+    "decisions": [
+      {
+        "match": [
+          [
+            "26"
+          ]
+        ],
+        "note": "next meeting 26 Nov"
+      }
+    ],
+    "action_items": [
+      {
+        "match": [
+          [
+            "syllabus"
+          ]
+        ],
+        "owner": "ritu",
+        "deadline": null
+      },
+      {
+        "match": [
+          [
+            "lab"
+          ]
+        ],
+        "owner": "verma",
+        "deadline": "2026-11-13"
+      },
+      {
+        "match": [
+          [
+            "minutes"
+          ]
+        ],
+        "owner": "ananya",
+        "deadline": null
+      }
+    ]
+  },
+  "t05": {
+    "meeting_date": "2026-11-13",
+    "decisions": [],
+    "action_items": [
+      {
+        "match": [
+          [
+            "budget"
+          ]
+        ],
+        "owner": "imran",
+        "deadline": "2026-11-17"
+      },
+      {
+        "match": [
+          [
+            "calendar"
+          ]
+        ],
+        "owner": "tara",
+        "deadline": "2026-11-19"
+      },
+      {
+        "match": [
+          [
+            "report"
+          ]
+        ],
+        "owner": "lena",
+        "deadline": "2026-11-20"
+      }
+    ]
+  },
+  "t06": {
+    "meeting_date": "2026-11-10",
+    "decisions": [],
+    "action_items": [
+      {
+        "match": [
+          [
+            "letter"
+          ],
+          [
+            "warden"
+          ]
+        ],
+        "owner": "farhan",
+        "deadline": "2026-11-18"
+      },
+      {
+        "match": [
+          [
+            "quote"
+          ],
+          [
+            "caterer"
+          ]
+        ],
+        "owner": "isha",
+        "deadline": "2026-11-16"
+      }
+    ]
+  },
+  "t07": {
+    "meeting_date": "2026-11-11",
+    "decisions": [
+      {
+        "match": [
+          [
+            "saturday"
+          ],
+          [
+            "14"
+          ]
+        ],
+        "note": "event on Saturday 14 Nov"
+      }
+    ],
+    "action_items": [
+      {
+        "match": [
+          [
+            "poster"
+          ]
+        ],
+        "owner": "arjun",
+        "deadline": "2026-11-12"
+      },
+      {
+        "match": [
+          [
+            "venue"
+          ]
+        ],
+        "owner": "simran",
+        "deadline": "2026-11-13"
+      },
+      {
+        "match": [
+          [
+            "report"
+          ]
+        ],
+        "owner": "pooja",
+        "deadline": "2026-11-16"
+      }
+    ]
+  },
+  "t08": {
+    "meeting_date": "2026-11-16",
+    "decisions": [],
+    "action_items": [
+      {
+        "match": [
+          [
+            "lab"
+          ]
+        ],
+        "owner": "maya",
+        "deadline": "2026-11-16"
+      },
+      {
+        "match": [
+          [
+            "form"
+          ]
+        ],
+        "owner": "maya",
+        "deadline": "2026-11-17"
+      },
+      {
+        "match": [
+          [
+            "slide"
+          ]
+        ],
+        "owner": "jon",
+        "deadline": "2026-11-19"
+      },
+      {
+        "match": [
+          [
+            "test"
+          ]
+        ],
+        "owner": "zoe",
+        "deadline": "2026-11-18"
+      },
+      {
+        "match": [
+          [
+            "build"
+          ]
+        ],
+        "owner": "jon",
+        "deadline": "2026-11-17"
+      }
+    ]
+  },
+  "t09": {
+    "meeting_date": "2026-11-20",
+    "decisions": [
+      {
+        "match": [
+          [
+            "200"
+          ]
+        ],
+        "note": "ticket price Rs 200"
+      }
+    ],
+    "action_items": [
+      {
+        "match": [
+          [
+            "auditorium"
+          ]
+        ],
+        "owner": "kabir",
+        "deadline": "2026-11-24"
+      },
+      {
+        "match": [
+          [
+            "website"
+          ]
+        ],
+        "owner": "dhruv",
+        "deadline": "2026-11-25"
+      },
+      {
+        "match": [
+          [
+            "shirt"
+          ]
+        ],
+        "owner": "ishita",
+        "deadline": "2026-11-23"
+      },
+      {
+        "match": [
+          [
+            "invite"
+          ]
+        ],
+        "owner": "anika",
+        "deadline": "2026-11-22"
+      },
+      {
+        "match": [
+          [
+            "feedback"
+          ]
+        ],
+        "owner": "veer",
+        "deadline": "2026-11-30"
+      },
+      {
+        "match": [
+          [
+            "cater"
+          ]
+        ],
+        "owner": "sana",
+        "deadline": null
+      }
+    ]
+  },
+  "t10": {
+    "meeting_date": "2026-11-23",
+    "decisions": [
+      {
+        "match": [
+          [
+            "postpone"
+          ],
+          [
+            "january"
+          ]
+        ],
+        "note": "postpone to January"
+      }
+    ],
+    "action_items": []
+  }
+}

@@ -1,0 +1,10 @@
+MEETING: Software Project - Weekly Standup
+DATE: 2026-11-04 (Wednesday)
+---
+Nisha: Quick round. Karan, you first.
+Karan: Login page still throws an error on mobile. I'll fix that bug by 6 November.
+Priya: Documentation for the API is half done. I'll finish the API docs by next Wednesday.
+Sam: The staging server is ready. I'll deploy the latest build to staging on Friday.
+Nisha: We have been debating the database for two weeks. Final decision: we are using PostgreSQL instead of MongoDB.
+Karan: Makes sense, joins are easier.
+Nisha: Okay, great. See you all Friday.

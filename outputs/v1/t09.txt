@@ -1,0 +1,41 @@
+```json
+{
+  "decisions": [
+    {
+      "decision": "Ticket price set to Rs 200"
+    }
+  ],
+  "action_items": [
+    {
+      "assignee": "Kabir",
+      "task": "Reserve the auditorium",
+      "deadline": "2026-11-24"
+    },
+    {
+      "assignee": "Dhruv",
+      "task": "Update the website with the schedule",
+      "deadline": "2026-11-25"
+    },
+    {
+      "assignee": "Ishita",
+      "task": "Order the t-shirts",
+      "deadline": "Monday"
+    },
+    {
+      "assignee": "Anika",
+      "task": "Send the invites",
+      "deadline": "2026-11-22"
+    },
+    {
+      "assignee": "Veer",
+      "task": "Collect the feedback forms",
+      "deadline": "End of the month"
+    },
+    {
+      "assignee": "Sana",
+      "task": "Look into catering options",
+      "deadline": null
+    }
+  ]
+}
+```

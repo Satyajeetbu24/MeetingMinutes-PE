@@ -1,0 +1,10 @@
+```json
+{
+  "decisions": [
+    {
+      "decision": "Postpone the hackathon to January due to exam clashes."
+    }
+  ],
+  "action_items": []
+}
+```

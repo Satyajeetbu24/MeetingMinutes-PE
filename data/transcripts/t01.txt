@@ -1,0 +1,14 @@
+MEETING: Robotics Club - Workshop Planning
+DATE: 2026-11-02 (Monday)
+---
+Aisha: Okay everyone, let's start. The main thing today is the Arduino workshop.
+Rohan: Which date are we going with?
+Aisha: Let's lock it. The workshop will be on 20 November. Everyone fine with that?
+Meera: Works for me.
+Aisha: Good. Rohan, can you book Seminar Hall 2?
+Rohan: Sure, I'll do it by Wednesday.
+Aisha: Meera, you were going to design the poster?
+Meera: Yes, I'll share a draft by Friday.
+Aisha: Perfect. And I'll email the sponsor list to the faculty advisor by 10 November.
+Rohan: Cool. That's all from my side.
+Aisha: Thanks all, meeting closed.

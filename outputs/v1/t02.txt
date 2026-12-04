@@ -1,0 +1,29 @@
+```json
+{
+  "meeting": "Software Project - Weekly Standup",
+  "date": "2026-11-04",
+  "decisions": [
+    {
+      "decision": "Using PostgreSQL instead of MongoDB for the database.",
+      "context": "Resolved a two-week debate regarding database selection."
+    }
+  ],
+  "action_items": [
+    {
+      "assignee": "Karan",
+      "task": "Fix the login page mobile error bug",
+      "due_date": "2026-11-06"
+    },
+    {
+      "assignee": "Priya",
+      "task": "Finish the API documentation",
+      "due_date": "Next Wednesday"
+    },
+    {
+      "assignee": "Sam",
+      "task": "Deploy the latest build to the staging server",
+      "due_date": "Friday"
+    }
+  ]
+}
+```

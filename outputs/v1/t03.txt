@@ -1,0 +1,22 @@
+```json
+{
+  "decisions": [],
+  "action_items": [
+    {
+      "task": "Confirm the chief guest",
+      "assignee": "Neha",
+      "deadline": "Thursday"
+    },
+    {
+      "task": "Collect the registration fees",
+      "assignee": "Dev",
+      "deadline": "15 November"
+    },
+    {
+      "task": "Book the sound system",
+      "assignee": "Unassigned",
+      "deadline": "20th"
+    }
+  ]
+}
+```

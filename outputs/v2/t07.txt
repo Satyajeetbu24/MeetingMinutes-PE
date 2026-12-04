@@ -1,0 +1,23 @@
+{
+  "decisions": [
+    "The event will take place on Saturday."
+  ],
+  "action_items": [
+    {
+      "task": "Print the poster",
+      "owner": "Arjun",
+      "deadline": "2026-11-12"
+    },
+    {
+      "task": "Call the venue to confirm",
+      "owner": "Simran",
+      "deadline": "2026-11-13"
+    },
+    {
+      "task": "Write the report",
+      "owner": "Pooja",
+      "deadline": "2026-11-16"
+    }
+  ],
+  "open_questions": []
+}

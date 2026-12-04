@@ -1,0 +1,21 @@
+{
+  "decisions": [],
+  "action_items": [
+    {
+      "task": "Prepare the budget sheet",
+      "owner": "Imran",
+      "deadline": "2026-11-17"
+    },
+    {
+      "task": "Handle the social media calendar",
+      "owner": "Tara",
+      "deadline": "2026-11-19"
+    },
+    {
+      "task": "Send the final report",
+      "owner": "Lena",
+      "deadline": "2026-11-20"
+    }
+  ],
+  "open_questions": []
+}

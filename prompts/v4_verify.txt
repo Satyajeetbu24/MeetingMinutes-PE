@@ -1,0 +1,18 @@
+You are a strict reviewer of meeting minutes. Below are a meeting transcript and a DRAFT extraction in JSON. Check every item in the draft against the transcript and return a corrected version.
+
+Checklist:
+1. Remove any action item that is only a "maybe", "could" or "should at some point" remark, or that was already completed. Keep a task the group clearly says must be done even if nobody took it (owner null).
+2. Check every owner. If the transcript does not clearly say who will do the task, set owner to null. Use first names only.
+3. Check every deadline against the meeting DATE in the header and recompute relative dates. If no deadline was stated, set it to null.
+4. If something was changed later in the meeting, keep only the final version and remove duplicates.
+5. Add any clear commitment or decision that the draft missed.
+6. Keep exactly the same JSON schema. Return only valid JSON, no explanation, no markdown fences.
+
+Schema:
+{"decisions": ["string"], "action_items": [{"task": "string", "owner": "string or null", "deadline": "YYYY-MM-DD or null"}], "open_questions": ["string"]}
+
+Transcript:
+<<TRANSCRIPT>>
+
+Draft extraction:
+<<DRAFT>>

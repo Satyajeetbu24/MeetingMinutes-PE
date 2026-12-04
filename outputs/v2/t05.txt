@@ -1,0 +1,25 @@
+{
+  "decisions": [
+    "Imran will take over the budget sheet.",
+    "Tara will handle the social media calendar.",
+    "Lena will send the final report by November 20th."
+  ],
+  "action_items": [
+    {
+      "task": "Prepare the budget sheet",
+      "owner": "Imran",
+      "deadline": "2026-11-17"
+    },
+    {
+      "task": "Handle the social media calendar",
+      "owner": "Tara",
+      "deadline": "2026-11-19"
+    },
+    {
+      "task": "Send the final report",
+      "owner": "Lena",
+      "deadline": "2026-11-20"
+    }
+  ],
+  "open_questions": []
+}

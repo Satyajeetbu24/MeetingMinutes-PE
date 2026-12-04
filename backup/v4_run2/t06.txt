@@ -1,0 +1,1 @@
+{"decisions": [], "action_items": [{"task": "Submit the complaint letter to the warden", "owner": "Farhan", "deadline": "2026-11-18"}, {"task": "Get quotes from two caterers", "owner": "Isha", "deadline": "2026-11-16"}], "open_questions": []}

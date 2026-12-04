@@ -1,0 +1,10 @@
+MEETING: Group Project - Demo Preparation
+DATE: 2026-11-16 (Monday)
+---
+Jon: Let's divide the demo prep. Maya, can you book the lab for the demo?
+Maya: I'll do that today.
+Jon: And send the permission form to the TA?
+Maya: Yes, I'll send it tomorrow.
+Jon: I'll finish the slides by Thursday.
+Zoe: I'll test the demo on Wednesday, so Jon, please send me the build before that.
+Jon: Okay, I'll send you the build on Tuesday.

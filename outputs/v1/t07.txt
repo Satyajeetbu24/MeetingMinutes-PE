@@ -1,0 +1,26 @@
+```json
+{
+  "decisions": [
+    {
+      "decision": "The event will be held on Saturday."
+    }
+  ],
+  "action_items": [
+    {
+      "assignee": "Arjun",
+      "task": "Get the event posters printed by tomorrow.",
+      "deadline": "Tomorrow"
+    },
+    {
+      "assignee": "Simran",
+      "task": "Call the venue to confirm the booking by Friday.",
+      "deadline": "Friday"
+    },
+    {
+      "assignee": "Pooja",
+      "task": "Write the report by next Monday.",
+      "deadline": "Next Monday"
+    }
+  ]
+}
+```

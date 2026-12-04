@@ -1,0 +1,30 @@
+```json
+{
+  "decisions": [
+    {
+      "topic": "Laundry timings",
+      "decision": "Agreed to review laundry timings at some point with no immediate rush."
+    },
+    {
+      "topic": "Gym",
+      "decision": "Deferred the discussion about adding a small gym to next year."
+    },
+    {
+      "topic": "Wi-Fi",
+      "decision": "Acknowledged the poor Wi-Fi on the third floor for potential router upgrades in the future."
+    }
+  ],
+  "action_items": [
+    {
+      "task": "Submit the mess complaint letter to the warden",
+      "assignee": "Farhan",
+      "deadline": "2026-11-18"
+    },
+    {
+      "task": "Get quotes from two caterers",
+      "assignee": "Isha",
+      "deadline": "Monday"
+    }
+  ]
+}
+```

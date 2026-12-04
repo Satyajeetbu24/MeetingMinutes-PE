@@ -1,0 +1,32 @@
+```json
+{
+  "decisions": [
+    {
+      "decision": "Imran will take over preparing the budget sheet from Tara due to Tara's exams."
+    },
+    {
+      "decision": "Tara will handle the social media calendar instead of the budget sheet."
+    },
+    {
+      "decision": "Lena's deadline for sending the final report is moved to November 20th to allow time to get the numbers first."
+    }
+  ],
+  "action_items": [
+    {
+      "assignee": "Imran",
+      "task": "Prepare the budget sheet",
+      "due_date": "2026-11-17"
+    },
+    {
+      "assignee": "Tara",
+      "task": "Handle the social media calendar",
+      "due_date": "2026-11-19"
+    },
+    {
+      "assignee": "Lena",
+      "task": "Send the final report",
+      "due_date": "2026-11-20"
+    }
+  ]
+}
+```

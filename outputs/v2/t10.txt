@@ -1,0 +1,7 @@
+{
+  "decisions": [
+    "Postpone the hackathon to January due to exam clashes."
+  ],
+  "action_items": [],
+  "open_questions": []
+}

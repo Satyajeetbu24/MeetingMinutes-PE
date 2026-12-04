@@ -1,0 +1,32 @@
+```json
+{
+  "decisions": [],
+  "action_items": [
+    {
+      "task": "Book the lab for the demo",
+      "assignee": "Maya",
+      "deadline": "Today (2026-11-16)"
+    },
+    {
+      "task": "Send the permission form to the TA",
+      "assignee": "Maya",
+      "deadline": "Tomorrow (2026-11-17)"
+    },
+    {
+      "task": "Finish the slides",
+      "assignee": "Jon",
+      "deadline": "Thursday (2026-11-19)"
+    },
+    {
+      "task": "Test the demo",
+      "assignee": "Zoe",
+      "deadline": "Wednesday (2026-11-18)"
+    },
+    {
+      "task": "Send the build to Zoe",
+      "assignee": "Jon",
+      "deadline": "Tuesday (2026-11-17)"
+    }
+  ]
+}
+```

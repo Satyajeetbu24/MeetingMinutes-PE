@@ -1,0 +1,3 @@
+Extract the action items and decisions from this meeting transcript and give them as JSON.
+
+<<TRANSCRIPT>>

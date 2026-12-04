@@ -1,0 +1,38 @@
+{
+  "decisions": [
+    "The ticket price will be Rs 200."
+  ],
+  "action_items": [
+    {
+      "task": "Reserve the auditorium",
+      "owner": "Kabir",
+      "deadline": "2026-11-24"
+    },
+    {
+      "task": "Update the website with the schedule",
+      "owner": "Dhruv",
+      "deadline": "2026-11-25"
+    },
+    {
+      "task": "Order the t-shirts",
+      "owner": "Ishita",
+      "deadline": "2026-11-23"
+    },
+    {
+      "task": "Send the invites",
+      "owner": "Anika",
+      "deadline": "2026-11-22"
+    },
+    {
+      "task": "Collect the feedback forms",
+      "owner": "Veer",
+      "deadline": "2026-11-30"
+    },
+    {
+      "task": "Look into catering options",
+      "owner": "Sana",
+      "deadline": null
+    }
+  ],
+  "open_questions": []
+}

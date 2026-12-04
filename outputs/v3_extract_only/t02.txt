@@ -1,0 +1,23 @@
+{
+  "decisions": [
+    "The project will use PostgreSQL instead of MongoDB"
+  ],
+  "action_items": [
+    {
+      "task": "Fix the login page mobile error bug",
+      "owner": "Karan",
+      "deadline": "2026-11-06"
+    },
+    {
+      "task": "Finish the API docs",
+      "owner": "Priya",
+      "deadline": "2026-11-11"
+    },
+    {
+      "task": "Deploy the latest build to staging",
+      "owner": "Sam",
+      "deadline": "2026-11-06"
+    }
+  ],
+  "open_questions": []
+}

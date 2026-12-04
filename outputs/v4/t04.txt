@@ -1,0 +1,23 @@
+{
+  "decisions": [
+    "The next department meeting will be held on 26 November"
+  ],
+  "action_items": [
+    {
+      "task": "Update the syllabus document for the new elective",
+      "owner": "Ritu",
+      "deadline": null
+    },
+    {
+      "task": "Send the lab schedule to everyone",
+      "owner": "Verma",
+      "deadline": "2026-11-15"
+    },
+    {
+      "task": "Circulate the minutes of this meeting",
+      "owner": "Ananya",
+      "deadline": null
+    }
+  ],
+  "open_questions": []
+}

@@ -1,0 +1,23 @@
+{
+  "decisions": [
+    "The Arduino workshop will be held on 20 November."
+  ],
+  "action_items": [
+    {
+      "task": "Book Seminar Hall 2",
+      "owner": "Rohan",
+      "deadline": "2026-11-04"
+    },
+    {
+      "task": "Share a draft of the poster",
+      "owner": "Meera",
+      "deadline": "2026-11-06"
+    },
+    {
+      "task": "Email the sponsor list to the faculty advisor",
+      "owner": "Aisha",
+      "deadline": "2026-11-10"
+    }
+  ],
+  "open_questions": []
+}
